@@ -4,8 +4,8 @@
 Welcome to the git_web_practice wiki!
 
 ***
-|Test| Test|
-|----|-----|
-|a   |a    |
-|----|-----|
+|Nombre      | Correo                      |
+|------------|-----------------------------|
+|Luis Rada   |larada255@uniandes.edu.co    |
+|------------|-----------------------------|
 ***
